@@ -3,15 +3,12 @@ from pico2d import load_image
 
 class Grass:
     image = None
-    def __init__(self, depth=0):
+    def __init__(self, x =400, y = 30):
         if not Grass.image:
             Grass.image = load_image('grass.png')
-        self.depth = depth
+        self.x, self.y = x, y
 
     def draw(self):
-        if self.depth == 1:
-            self.image.draw(400, 15)
-        elif self.depth == 0:
-            self.image.draw(400, 35)
+        self.image.draw(self.x, self.y)
     def update(self):
         pass
