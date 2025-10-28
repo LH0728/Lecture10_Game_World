@@ -23,7 +23,6 @@ def handle_events():
 
 def reset_world():
     global boy
-
     boy = Boy()
     game_world.add_object(boy, 1)
 
